@@ -325,7 +325,7 @@ button { cursor: pointer; }
 .mood-pill.active { background: var(--gold); border-color: var(--gold); color: #0c0e14; font-weight: 700; }
 .quote-textarea {
   width: 100%;
-  min-height: 88px;
+  min-height: 132px;
   padding: 12px 14px;
   border-radius: 9px;
   border: 1px solid var(--border-hi);
