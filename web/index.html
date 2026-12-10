@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>XDissect | Dissect X posts &amp; Articles into clean Markdown</title>
+  <meta name="description" content="Paste any X post or Article link to pull plain Markdown, original media, real reach metrics, and sharp Quote drafts. Open-source, no login, no cookies." />
+  <meta name="theme-color" content="#0D0F18" />
+  <link rel="canonical" href="https://minhanh.fun/xdissect/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=4" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mian Studio" />
+  <meta property="og:title" content="XDissect | Dissect X posts &amp; Articles into clean Markdown" />
+  <meta property="og:description" content="Paste any X post or Article link to pull plain Markdown, original media, and real reach metrics. No login, no cookies." />
+  <meta property="og:url" content="https://minhanh.fun/xdissect/" />
+  <meta property="og:image" content="https://minhanh.fun/assets/mian-banner.png?v=4" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@mianmakes" />
+  <meta name="twitter:title" content="XDissect | Dissect X posts &amp; Articles into clean Markdown" />
+  <meta name="twitter:description" content="Plain Markdown, original media, and real reach metrics from any X link. No login, no cookies." />
+  <meta name="twitter:image" content="https://minhanh.fun/assets/mian-banner.png?v=4" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1JNP0BC92K"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1JNP0BC92K');</script>
+</head>
+<body>
+  <header class="xtm-header" role="banner">
+    <div class="xtm-header-inner">
+      <div class="xtm-brand-group">
+        <a class="xtm-brand" href="/xdissect/" aria-label="XDissect Home">
+          <span class="xtm-logo mono">XDissect</span>
+        </a>
+        <a class="xtm-back-link" href="/" data-i18n="navArcade">Mian Arcade</a>
+      </div>
+
+      <div class="xtm-controls">
+        <a class="hdr-btn" href="https://github.com/blackrya/xdissect" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repo">
+          <svg class="ico-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          <span class="hdr-lbl">GitHub</span>
+        </a>
+
+        <div class="lang-picker" id="lang-picker">
+          <button type="button" class="hdr-btn" id="lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span id="lang-code" class="mono">EN</span>
+          </button>
+          <div class="lang-menu hidden" id="lang-menu" role="listbox" aria-label="Languages"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="xtm-main">
+    <!-- CLEAN ENGINEER HERO -->
+    <section class="xtm-hero">
+      <h1 class="xtm-h1" data-i18n="heroTitle">XDissect</h1>
+      <p class="xtm-sub" data-i18n="heroSub">Paste any X post or Article link to pull plain Markdown, original media, and real reach metrics. No login, no cookies.</p>
+
+      <form class="xtm-form" id="xtm-form" novalidate>
+        <input type="url" id="xtm-input" class="xtm-input mono" autocomplete="off" spellcheck="false" placeholder="https://x.com/handle/status/..." aria-label="X post URL" />
+        <button type="submit" id="xtm-submit" class="xtm-btn-primary">
+          <span id="xtm-submit-txt" data-i18n="btnExtract">Extract</span>
+        </button>
+      </form>
+
+      <div class="xtm-samples hidden" id="xtm-samples">
+        <span class="xtm-samples-lbl mono" data-i18n="tryLive">Trending now</span>
+        <div class="xtm-samples-list" id="xtm-samples-list"></div>
+      </div>
+
+      <p class="xtm-error hidden" id="xtm-error" role="alert"></p>
+    </section>
+
+    <!-- RESULT WORKSPACE -->
+    <section class="xtm-result hidden" id="xtm-result" aria-live="polite">
+      <!-- AUTHOR & REAL REACH METRICS -->
+      <article class="xtm-card">
+        <div class="res-author-row">
+          <div class="res-author-left">
+            <img id="res-avatar" class="res-avatar hidden" alt="" width="40" height="40" />
+            <div>
+              <div class="res-author-name-line">
+                <strong id="res-name"></strong>
+                <span id="res-handle" class="mono res-handle"></span>
+              </div>
+              <div class="res-meta mono">
+                <span id="res-date"></span>
+                <span id="res-type-badge" class="type-pill hidden"></span>
+              </div>
+            </div>
+          </div>
+          <div class="res-badges mono" id="res-badges"></div>
+        </div>
+
+        <div class="metrics-grid mono">
+          <div class="metric-box highlight-gold">
+            <span class="metric-lbl" data-i18n="mOutlier">Reach / Followers</span>
+            <strong class="metric-val" id="m-outlier">—</strong>
+            <small class="metric-sub" id="m-outlier-tier"></small>
+          </div>
+          <div class="metric-box highlight-cyan">
+            <span class="metric-lbl" data-i18n="mBmLike">Bookmarks / Likes</span>
+            <strong class="metric-val" id="m-bmlike">—</strong>
+            <small class="metric-sub" id="m-bm-flag"></small>
+          </div>
+          <div class="metric-box">
+            <span class="metric-lbl" data-i18n="mViews">Views</span>
+            <strong class="metric-val" id="m-views">—</strong>
+            <small class="metric-sub" id="m-eng-rate"></small>
+          </div>
+          <div class="metric-box">
+            <span class="metric-lbl" data-i18n="mFollowers">Followers</span>
+            <strong class="metric-val" id="m-followers">—</strong>
+            <small class="metric-sub" id="m-likes-bms"></small>
+          </div>
+        </div>
+
+        <!-- MARKDOWN EXPORT BAR -->
+        <div class="action-bar">
+          <button type="button" class="act-btn act-gold" id="btn-copy-md" data-i18n="actCopyMd">Copy Markdown</button>
+          <button type="button" class="act-btn" id="btn-copy-ai" data-i18n="actCopyAi">Copy for Claude / Cursor</button>
+          <button type="button" class="act-btn" id="btn-dl-md" data-i18n="actDownload">Download .md</button>
+        </div>
+      </article>
+
+      <!-- DEADPAN QUOTE ON X STUDIO (6 Languages x 6 Moods = 211K+ combos/lang) -->
+      <article class="xtm-card quote-studio" aria-label="Quote on X">
+        <div class="card-head-row">
+          <h2 class="card-h2" data-i18n="quoteTitle">Quote on X</h2>
+          <span class="mono card-chip" id="quote-combos-pill">6.9M+ combos</span>
+        </div>
+
+        <div class="mood-bar" id="mood-bar" role="tablist" aria-label="Quote mood"></div>
+
+        <textarea id="quote-textarea" class="quote-textarea" rows="3" spellcheck="true" aria-label="Quote text"></textarea>
+
+        <div class="quote-actions">
+          <button type="button" class="act-btn" id="btn-quote-shuffle" data-i18n="btnShuffle">Shuffle</button>
+          <button type="button" class="act-btn" id="btn-quote-copy" data-i18n="btnCopyQuote">Copy Quote</button>
+          <a class="act-btn act-gold" id="btn-quote-x" href="#" target="_blank" rel="noopener noreferrer" data-i18n="actQuoteX">Quote on X →</a>
+        </div>
+
+        <div class="ai-quote-bar" aria-label="Deep Quote with AI">
+          <span class="ai-quote-lbl mono" data-i18n="aiQuoteLbl">Deep Quote with AI</span>
+          <div class="ai-quote-btns">
+            <a class="ai-btn" id="btn-ai-chatgpt" href="#" target="_blank" rel="noopener noreferrer">ChatGPT ↗</a>
+            <a class="ai-btn" id="btn-ai-claude" href="#" target="_blank" rel="noopener noreferrer">Claude ↗</a>
+            <a class="ai-btn" id="btn-ai-grok" href="#" target="_blank" rel="noopener noreferrer">Grok ↗</a>
+            <button type="button" class="ai-btn ai-btn-copy" id="btn-ai-copy-prompt" data-i18n="btnCopyPrompt">Copy Prompt</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- CONTENT & MEDIA -->
+      <div class="res-split">
+        <article class="xtm-card">
+          <div class="card-head-row">
+            <h2 class="card-h2" data-i18n="secPreview">Markdown Output</h2>
+            <span class="mono card-chip" id="md-char-count">0 chars</span>
+          </div>
+          <pre class="md-pre mono" id="md-output"></pre>
+        </article>
+
+        <article class="xtm-card hidden" id="media-card">
+          <div class="card-head-row">
+            <h2 class="card-h2" data-i18n="secMedia">Original Media</h2>
+            <span class="mono card-chip" id="media-count">0</span>
+          </div>
+          <div class="media-grid" id="media-grid"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CLI STRIP -->
+    <section class="xtm-card cli-card">
+      <div class="card-head-row">
+        <h2 class="card-h2" data-i18n="cliTitle">CLI (Node 18+, zero dependencies)</h2>
+        <span class="mono card-chip">MIT</span>
+      </div>
+      <pre class="cli-pre mono">npx github:blackrya/xdissect https://x.com/username/status/1234567890 --prompt --out post.md</pre>
+    </section>
+
+    <footer class="xtm-footer mono">
+      <span>Mian Studio · <a href="/">minhanh.fun</a> · <a href="https://github.com/blackrya/xdissect" target="_blank" rel="noopener noreferrer">github.com/blackrya/xdissect</a> · <a href="https://x.com/mianmakes" target="_blank" rel="noopener noreferrer">@mianmakes</a></span>
+    </footer>
+  </main>
+
+  <div class="xtm-toast hidden" id="xtm-toast" role="status"></div>
+  <script src="./quotes-engine.js?v=4" defer></script>
+  <script src="./app.js?v=7" defer></script>
+</body>
+</html>

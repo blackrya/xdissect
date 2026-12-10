@@ -1,0 +1,37 @@
+{
+  "name": "xdissect",
+  "version": "1.0.0",
+  "description": "Dissect any X (Twitter) post or long-form X Article into clean Markdown, original media links, real reach metrics, and sharp Quote drafts. Zero login, zero cookies, zero X API key.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mian Studio (blackrya)",
+  "homepage": "https://minhanh.fun/xdissect/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blackrya/xdissect.git"
+  },
+  "bin": {
+    "xdissect": "./bin/xdissect.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "xdissect",
+    "x",
+    "twitter",
+    "markdown",
+    "x-article",
+    "obsidian",
+    "claude",
+    "cursor",
+    "cli",
+    "quote-post"
+  ],
+  "files": [
+    "bin/",
+    "web/",
+    "README.md",
+    "LICENSE"
+  ]
+}
